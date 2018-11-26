@@ -1,5 +1,3 @@
-# Cahier des charges
-
 Notre projet consiste à traduire un sous-ensemble du langage Bash vers du C. Il sera réalisé en Python.
 
 ## Définition précise du projet
